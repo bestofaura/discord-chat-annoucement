@@ -1,0 +1,25 @@
+# **Last UPDATED VERSION**
+# 8/03/2026
+
+# Created By: BestOfAura
+# Pluings required,
+# DiSky
+# Skirpt.sk ( these are plugins
+
+
+# SKRIPT MAY NOT WORK, CONTACT cerm__ On discord for support.
+
+options:
+    # --- config ---
+    webhook_url: "YOUR_DISCORD_WEBHOOK_URL_HERE"
+    message_content: "📢 **Server Update:** Don't forget to check out our new store items!"
+    # ---------------------
+
+every 5 minutes:
+    execute console command "senddiscordannouncement"
+
+command /senddiscordannouncement:
+    permission: op
+    trigger:
+        send message {@message_content} to webhook {@webhook_url}
+        broadcast "&b[Discord] &fAnnouncement sent!"
